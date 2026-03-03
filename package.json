@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/colbyfayock/demo-github-actions#readme",
   "devDependencies": {
-    "jest": "^26.0.1"
+    "jest": "^30.2.0"
   }
 }
